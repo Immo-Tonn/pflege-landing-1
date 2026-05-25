@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* @apply bg-brandWarm text-slate-900 antialiased; */
+    /* @apply bg-bgBase text-primary antialiased; */
+    @apply bg-[#F9F4F0] text-primary antialiased;
+  }
+}
+
+/* Плавный скролл к секциям */
+html {
+  scroll-behavior: smooth;
+}
