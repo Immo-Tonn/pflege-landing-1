@@ -29,7 +29,7 @@ export const Datenschutz = () => {
             </div>
           </section>
 
-          <section>
+        <section>
             <h2 className="text-2xl font-bold text-secondary mb-4">3. Datenerfassung auf dieser Website</h2>
             <h3 className="text-lg font-bold text-white mt-4 mb-2">Kontaktformular</h3>
             <p>

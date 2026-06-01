@@ -1,4 +1,6 @@
-import  { useState } from 'react';
+import { useState } from 'react';
+
+
 import axios from 'axios';
 
 export const ContactForm = () => {
@@ -37,11 +39,11 @@ export const ContactForm = () => {
       setMessage('');
 
       setTimeout(() => setStatus('idle'), 3000);
-    } catch (error: any) {
+    } catch (error) {
   console.error('Полная ошибка:', error);
 
-  if (error.response) {
-    console.log('Telegram ответ:', error.response.data);
+  if (axios.isAxiosError(error)) {
+    console.log('Telegram ответ:', error.response?.data);
   }
 
   setStatus('error');

@@ -1,4 +1,6 @@
+
 import { useEffect } from 'react';
+
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { Header } from './components/layout/Header';
 import { Hero } from './components/sections/Hero';

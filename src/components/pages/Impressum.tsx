@@ -1,5 +1,4 @@
 
-
 export const Impressum = () => {
   return (
     <main className="bg-[#4a5d4a] min-h-screen pt-32 pb-20 text-[#FDF8F5]">

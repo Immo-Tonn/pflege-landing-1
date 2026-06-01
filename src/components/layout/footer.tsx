@@ -57,7 +57,7 @@ export const Footer = () => {
            target="_blank"
            rel="noopener noreferrer"
            aria-label="Facebook Seite"
-          >
+>
   <Facebook size={20} />
 </a>
             </div>
