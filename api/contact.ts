@@ -40,5 +40,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       text: telegramMessage,
       parse_mode: 'Markdown',
     });
-    
-    
+   // Возвращаем успешный ответ фронтенду
+    return res.status(200).json({ success: true });
+
+  } catch (error) {
+    // Безопасно приводим ошибку к типу AxiosError или стандартному объекту Error
+    const errorMessage = axios.isAxiosError(error)
+      ? error.response?.data || error.message
+      : (error as Error).message;
+
+    console.error('Ошибка отправки в Telegram:', errorMessage);
+    return res.status(500).json({ error: 'Ошибка сервера при отправке сообщения' });
+  }
+}
