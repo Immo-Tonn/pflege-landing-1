@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Phone } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const navigate = useNavigate();
+ 
   const location = useLocation();
 
   const menuItems = [

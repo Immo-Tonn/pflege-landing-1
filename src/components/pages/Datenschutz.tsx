@@ -1,4 +1,3 @@
-import React from 'react';
 
 export const Datenschutz = () => {
   return (
@@ -31,11 +30,11 @@ export const Datenschutz = () => {
           </section>
 
           <section>
-            <h2 className="text-2xl font-bold text-secondary mb-4">3. Datenerfassung auf этой Website</h2>
+            <h2 className="text-2xl font-bold text-secondary mb-4">3. Datenerfassung auf dieser Website</h2>
             <h3 className="text-lg font-bold text-white mt-4 mb-2">Kontaktformular</h3>
             <p>
               Wenn Sie mir per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Anfrageformular 
-              inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage и für den Fall von 
+              inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von 
               Anschlussfragen bei mir gespeichert. Diese Daten gebe ich nicht ohne Ihre Einwilligung weiter.
             </p>
           </section>
@@ -43,7 +42,7 @@ export const Datenschutz = () => {
           <section>
             <h2 className="text-2xl font-bold text-secondary mb-4">4. Ihre Rechte</h2>
             <p>
-              Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger и Zweck Ihrer gespeicherten 
+              Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten 
               personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung oder Löschung dieser Daten zu verlangen.
             </p>
           </section>

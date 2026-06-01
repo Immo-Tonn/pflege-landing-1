@@ -1,4 +1,3 @@
-import React from 'react';
 import { Mail, Phone, Heart, Facebook } from 'lucide-react';
 import { Link } from 'react-router-dom'; // Добавили импорт для переходов
 
@@ -45,12 +44,22 @@ export const Footer = () => {
             </ul>
 
             <div className="flex gap-4 mt-8">
-              <a href="https://wa.me/49123456789" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-full bg-[#4a5d4a] text-[#FDF8F5] hover:bg-[#4a5d4a]/80 transition-all shadow-sm">
-                <WhatsAppIcon size={20} />
-              </a>
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-full bg-[#4a5d4a] text-[#FDF8F5] hover:bg-[#4a5d4a]/80 transition-all shadow-sm">
-                <Facebook size={20} />
-              </a>
+          <a
+            href="https://wa.me/49123456789"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp kontaktieren"
+          >
+           <WhatsAppIcon size={20} />
+          </a>
+         <a
+           href="https://facebook.com"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Facebook Seite"
+          >
+  <Facebook size={20} />
+</a>
             </div>
           </div>
 

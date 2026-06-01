@@ -1,4 +1,4 @@
-import React from 'react';
+
 import heroImg from '../../assets/hero-betreuung.jpeg';
 import { MapPin } from 'lucide-react';
 
